@@ -24,3 +24,10 @@ division() {
 modulo() {
     echo $(( $1 % $2 ))
 }
+
+# Calcul de la puissance
+puissance() {
+    echo $(( $1 ** $2 ))
+}
+
+echo "debug"
