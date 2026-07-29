@@ -29,3 +29,7 @@ modulo() {
 puissance() {
     echo $(( $1 ** $2 ))
 }
+
+racine_carree() {
+    echo "scale=2; sqrt($1)" | bc -l
+}
