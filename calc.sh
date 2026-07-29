@@ -20,3 +20,7 @@ division() {
         echo $(( $1 / $2 ))
     fi
 }
+
+modulo() {
+    echo $(( $1 % $2 ))
+}
