@@ -8,3 +8,7 @@ addition() {
 soustraction() {
     echo $(( $1 - $2 ))
 }
+
+multiplication() {
+    echo $(( $1 * $2 ))
+}
