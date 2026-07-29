@@ -29,5 +29,3 @@ modulo() {
 puissance() {
     echo $(( $1 ** $2 ))
 }
-
-echo "debug"
