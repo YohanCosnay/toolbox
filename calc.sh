@@ -1,6 +1,10 @@
 #!/bin/bash
-# Script de calcul basique
+# Script de calcul - addition et soustraction
 
 addition() {
     echo $(( $1 + $2 ))
+}
+
+soustraction() {
+    echo $(( $1 - $2 ))
 }
