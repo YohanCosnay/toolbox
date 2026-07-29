@@ -12,3 +12,11 @@ soustraction() {
 multiplication() {
     echo $(( $1 * $2 ))
 }
+
+division() {
+    if [ $2 -eq 0 ]; then
+        echo "Erreur : division par zéro impossible"
+    else
+        echo $(( $1 / $2 ))
+    fi
+}
